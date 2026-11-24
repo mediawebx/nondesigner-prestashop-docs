@@ -80,3 +80,18 @@ Documentation available in English, German, Spanish, French, Italian and Polish.
 
 - [Media Web](https://www.mediaweb-x.com/): module developer
 - [YouTube channel](https://www.youtube.com/@mediawebx)
+
+## Use cases and product designer guide (all languages)
+
+- [Use cases of the PrestaShop product customization module (English)](https://www.nondesigner.com/en/use-cases.html): print products, large format, stickers and labels, signs, gadgets and packaging, with 19 demo products
+- [PrestaShop product designer guide (English)](https://www.nondesigner.com/en/prestashop-product-designer-guide.html): how a web-to-print customizer works, 7-step flow and 8 selection criteria
+- [Cas d'usage du module PrestaShop de personnalisation de produits (français)](https://www.nondesigner.com/fr/cas-d-usage.html): produits imprimés, grand format, autocollants et étiquettes, enseignes, gadgets et packaging, avec 19 produits de démo
+- [Guide du product designer pour PrestaShop (français)](https://www.nondesigner.com/fr/guide-product-designer-prestashop.html): fonctionnement d'un customizer web to print, flux en 7 étapes et 8 critères de choix
+- [Anwendungsfälle des PrestaShop-Moduls zur Produktpersonalisierung (Deutsch)](https://www.nondesigner.com/de/anwendungsfaelle.html): Druckprodukte, Großformat, Aufkleber und Etiketten, Schilder, Gadgets und Verpackungen, mit 19 Demo-Produkten
+- [Leitfaden zum PrestaShop Produktdesigner (Deutsch)](https://www.nondesigner.com/de/prestashop-product-designer-leitfaden.html): so funktioniert ein Web-to-Print-Customizer, Ablauf in 7 Schritten und 8 Auswahlkriterien
+- [Casos de uso del módulo PrestaShop de personalización de productos (español)](https://www.nondesigner.com/es/casos-de-uso.html): impresos, gran formato, adhesivos y etiquetas, rótulos, artículos promocionales y packaging, con 19 productos de demostración
+- [Guía del diseñador de productos para PrestaShop (español)](https://www.nondesigner.com/es/guia-product-designer-prestashop.html): cómo funciona un customizer web to print, flujo en 7 pasos y 8 criterios de elección
+- [Zastosowania modułu PrestaShop do personalizacji produktów (polski)](https://www.nondesigner.com/pl/przypadki-uzycia.html): druki, duży format, naklejki i etykiety, szyldy i tabliczki, gadżety i opakowania, z 19 produktami demo
+- [Poradnik o projektancie produktów PrestaShop (polski)](https://www.nondesigner.com/pl/przewodnik-product-designer-prestashop.html): jak działa customizer web to print, proces w 7 krokach i 8 kryteriów wyboru
+- [Casi d'uso del modulo PrestaShop per personalizzare i prodotti (italiano)](https://www.nondesigner.com/casi-d-uso.html): prodotti tipografici, grande formato, adesivi ed etichette, insegne e targhe, gadget e packaging, con 19 prodotti demo
+- [Guida al product designer per PrestaShop (italiano)](https://www.nondesigner.com/guida-product-designer-prestashop.html): come funziona un customizer web-to-print, flusso in 7 passaggi e 8 criteri di scelta
