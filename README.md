@@ -8,6 +8,7 @@ This repository contains the **public user guide and configuration manual** of t
 - Live demo: [nondesigner.com/demonondesigner/](https://www.nondesigner.com/demonondesigner/)
 - Buy on PrestaShop Addons: [NonDesigner – 2D graphic designer for custom products](https://addons.prestashop.com/en/product-variants/99215-nondesigner-2d-graphic-designer-for-personalised-products.html)
 - Developer: [Media Web](https://www.mediaweb-x.com/)
+- Community: [r/NonDesigner on Reddit](https://www.reddit.com/r/NonDesigner/)
 
 ## Documentation by language
 

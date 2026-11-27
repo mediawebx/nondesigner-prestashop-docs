@@ -80,6 +80,7 @@ Documentation available in English, German, Spanish, French, Italian and Polish.
 
 - [Media Web](https://www.mediaweb-x.com/): module developer
 - [YouTube channel](https://www.youtube.com/@mediawebx)
+- [Reddit community r/NonDesigner](https://www.reddit.com/r/NonDesigner/): questions, tips and showcases from NonDesigner users (official support goes through PrestaShop Addons)
 
 ## Use cases and product designer guide (all languages)
 
